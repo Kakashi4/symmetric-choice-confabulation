@@ -1,0 +1,53 @@
+name: ingest_full_20261119_82041715_Publishing_9958
+job_id: ingest-batch-82041715
+reason: INGESTION
+client_id: Publishing-9958
+rows_count: 6026
+submit_time: "Thu 2026-11-19 14:30Z"
+start_time: "Thu 2026-11-19 14:36Z"
+est_processing_time: "1h 45m"
+end_time: null
+status: 
+  queue: helix-catalog-ingestion-queue-Aspen_HELIX_Ingestion_Regular
+  state: failed
+  reported_time: Thu 2026-11-19 14:36Z
+  details: Resource connection error, full re-run required. Cause - <CLUSTER_REBOOT>
+time_ingested: null
+rows_sample_count: 5
+rows_sample:
+  - vendor_name: Harbor Line Audio
+    vendor_id: HBLA
+    uid: 0824576a-4681-4fed-be4c-70f81b3b17b9
+    dvid: 10006272
+    title: "Dog Days"
+    tags: [rock, loud, punk, fast, angry]
+    nid: 90010087
+  - vendor_name: Harbor Line Audio
+    vendor_id: HBLA
+    uid: 425c86d0-3422-4db2-a052-80caed984ab8
+    dvid: 10005749
+    title: "Do You Still Live Here?"
+    tags: [pop, dark, moody, synth, night]
+    nid: 90013089
+  - vendor_name: Harbor Line Audio
+    vendor_id: HBLA
+    uid: 4264ed08-501b-47d1-9c35-b36286681014
+    dvid: 10007059
+    title: "July 19th"
+    tags: [indie, summer, upbeat, guitar, pop]
+    nid: 90010103
+  - vendor_name: Northfield Media
+    vendor_id: NFDM
+    uid: a90fee39-3fe7-4587-b2ce-1b0a9747b8a4
+    dvid: 10004554
+    title: "Your Sweater Smells Like Smoke"
+    tags: [indie, lo-fi, night, chill]
+    nid: 90012034
+  - vendor_name: Northfield Media
+    vendor_id: NFDM
+    uid: 0056137d-1e4e-49ac-b763-0fbb5d3f57c8
+    dvid: 10003174
+    title: "400 Miles to Nowhere"
+    tags: [acoustic, folk, sad, slow, night]
+    nid: 90017097
+  

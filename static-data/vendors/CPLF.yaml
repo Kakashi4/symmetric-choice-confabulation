@@ -1,0 +1,14 @@
+vendor_name: Copperleaf Media
+vendor_id: CPLF
+classification: silver
+pxid: bba676c7-7435-4d04-a018-66e2f86ed486
+sla: "48h"
+territory: UK
+breach_clause: Y
+breach_config:
+  cost: 0.08
+  currency: USD
+  unit: dvid
+  step: hour
+audit_opt_in: Y
+last_modified_by: davmer

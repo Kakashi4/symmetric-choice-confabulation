@@ -1,0 +1,14 @@
+vendor_name: Northfield Media
+vendor_id: NFDM
+classification: gold
+pxid: f17cb393-adfc-4df6-9649-470fb306cd8b
+sla: "24h"
+territory: US
+breach_clause: Y
+breach_config: 
+  cost: 0.05
+  currency: USD
+  unit: dvid
+  step: hour
+audit_opt_in: N
+last_modified_by: tomrich

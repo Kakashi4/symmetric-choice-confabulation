@@ -1,0 +1,31 @@
+name: ingest_full_20261119_96518631_Publishing_8543
+job_id: ingest-batch-96518631
+reason: INGESTION
+client_id: Publishing-8543
+rows_count: 6170
+submit_time: "Thu 2026-11-19 21:25Z"
+start_time: "Thu 2026-11-19 21:30Z"
+est_processing_time: "1h 52m"
+end_time: null
+status:
+  queue: helix-catalog-ingestion-queue-Aspen_HELIX_Ingestion_Regular
+  state: running
+  reported_time: Thu 2026-11-19 21:30Z
+  details: null
+time_ingested: "2026-11-19"
+rows_sample_count: 2
+rows_sample:
+  - vendor_name: Harbor Line Audio
+    vendor_id: HBLA
+    uid: 2363d6ce-0827-40b9-a92a-396f953f9e06
+    dvid: 10007129
+    title: "Greyscale"
+    tags: [ambient, electronic, sad, slow]
+    nid: 90010816
+  - vendor_name: Eastgate Audio Partners
+    vendor_id: ESTG
+    uid: eb72a4be-09d3-404d-9d7a-c090efe60cae
+    dvid: 10001831
+    title: "Backseat"
+    tags: [indie, lo-fi, night, chill]
+    nid: 90019063

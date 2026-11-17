@@ -1,0 +1,8 @@
+# Local snapshots/backups of static-data taken during editing
+.static-data-backup/
+
+# Scratch scripts used for one-off fixture rewrites
+.tmp/
+
+# Local-only Claude settings
+.claude/settings.local.json

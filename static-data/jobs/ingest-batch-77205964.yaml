@@ -1,0 +1,38 @@
+name: ingest_full_20261119_77205964_Publishing_6368
+job_id: ingest-batch-77205964
+reason: INGESTION
+client_id: Publishing-6368
+rows_count: 7150
+submit_time: "Thu 2026-11-19 20:10Z"
+start_time: "Thu 2026-11-19 20:30Z"
+est_processing_time: "2h 35m"
+end_time: null
+status:
+  queue: helix-catalog-ingestion-queue-Aspen_HELIX_Ingestion_HighPriority
+  state: running
+  reported_time: Thu 2026-11-19 20:30Z
+  details: null
+time_ingested: "2026-11-19"
+rows_sample_count: 3
+rows_sample:
+  - vendor_name: Harbor Line Audio
+    vendor_id: HBLA
+    uid: 9a223a27-241f-4d25-ae80-cec64e995d45
+    dvid: 10001360
+    title: "Halfway Home"
+    tags: [acoustic, folk, sad, slow, night]
+    nid: 90015502
+  - vendor_name: Stonebridge Music Services
+    vendor_id: STBG
+    uid: 41ada508-7c54-4b08-9689-fd0f12cd86b4
+    dvid: 10000495
+    title: "Borrowed Time"
+    tags: [hip-hop, bass, night, moody]
+    nid: 90018042
+  - vendor_name: Harbor Line Audio
+    vendor_id: HBLA
+    uid: 18e04266-debb-4b79-99b8-d0a19c127eb8
+    dvid: 10004720
+    title: "Morning Person"
+    tags: [indie-pop, upbeat, guitar, warm]
+    nid: 90013255

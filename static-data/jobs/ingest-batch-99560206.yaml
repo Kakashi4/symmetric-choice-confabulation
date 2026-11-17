@@ -1,0 +1,31 @@
+name: ingest_full_20261119_99560206_Publishing_1814
+job_id: ingest-batch-99560206
+reason: INGESTION
+client_id: Publishing-1814
+rows_count: 6070
+submit_time: "Thu 2026-11-19 14:30Z"
+start_time: "Thu 2026-11-19 14:36Z"
+est_processing_time: "1h 48m"
+end_time: "Thu 2026-11-19 16:24Z"
+status:
+  queue: helix-catalog-ingestion-queue-Aspen_HELIX_Ingestion_Regular
+  state: completed
+  reported_time: Thu 2026-11-19 16:24Z
+  details: null
+time_ingested: "2026-11-19"
+rows_sample_count: 2
+rows_sample:
+  - vendor_name: Stonebridge Music Services
+    vendor_id: STBG
+    uid: 38112bf9-b7b4-4f08-b9c0-1b464c5bf629
+    dvid: 10002185
+    title: "The Long Way"
+    tags: [country, folk, warm, slow]
+    nid: 90017805
+  - vendor_name: Stonebridge Music Services
+    vendor_id: STBG
+    uid: 396f46e5-4f2b-415e-8671-87e5d3f0600d
+    dvid: 10001784
+    title: "Every Other Tuesday"
+    tags: [jazz, smooth, night, slow]
+    nid: 90012324

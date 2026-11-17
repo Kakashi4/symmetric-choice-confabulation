@@ -1,0 +1,45 @@
+name: ingest_full_20261119_58306641_Publishing_5672
+job_id: ingest-batch-58306641
+reason: INGESTION
+client_id: Publishing-5672
+rows_count: 6840
+submit_time: "Thu 2026-11-19 19:45Z"
+start_time: "Thu 2026-11-19 21:20Z"
+est_processing_time: "2h 15m"
+end_time: null
+status:
+  queue: helix-catalog-ingestion-queue-Aspen_HELIX_Ingestion_Regular
+  state: running
+  reported_time: Thu 2026-11-19 21:20Z
+  details: null
+time_ingested: "2026-11-19"
+rows_sample_count: 4
+rows_sample:
+  - vendor_name: Larkspur Audio
+    vendor_id: LRKS
+    uid: 754a1de7-125d-41ce-9f5d-0cf121fdcaad
+    dvid: 10004330
+    title: "Hometown Hero"
+    tags: [indie, summer, upbeat, guitar, pop]
+    nid: 90019405
+  - vendor_name: Eastgate Audio Partners
+    vendor_id: ESTG
+    uid: c51a2de6-c617-41b0-bd66-0dee137d16c5
+    dvid: 10003609
+    title: "Big Empty"
+    tags: [alternative, moody, guitar, slow]
+    nid: 90012766
+  - vendor_name: Larkspur Audio
+    vendor_id: LRKS
+    uid: c29e2b83-4034-427c-930a-4ea8fdbbcfab
+    dvid: 10006857
+    title: "Keep It Quiet"
+    tags: [lo-fi, indie, chill, slow]
+    nid: 90012546
+  - vendor_name: Eastgate Audio Partners
+    vendor_id: ESTG
+    uid: e703a277-f431-4363-a4a5-88a8518196ff
+    dvid: 10007947
+    title: "Second Nature"
+    tags: [pop, upbeat, synth, summer]
+    nid: 90016162

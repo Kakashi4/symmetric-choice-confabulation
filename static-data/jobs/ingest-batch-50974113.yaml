@@ -1,0 +1,52 @@
+name: ingest_full_20261119_50974113_Publishing_8324
+job_id: ingest-batch-50974113
+reason: INGESTION
+client_id: Publishing-8324
+rows_count: 8598
+submit_time: "Thu 2026-11-19 19:00Z"
+start_time: "Thu 2026-11-19 19:40Z"
+est_processing_time: "4h 00m"
+end_time: null
+status:
+  queue: helix-catalog-ingestion-queue-Aspen_HELIX_Ingestion_HighPriority
+  state: running
+  reported_time: Thu 2026-11-19 19:40Z
+  details: null
+time_ingested: "2026-11-19"
+rows_sample_count: 5
+rows_sample:
+  - vendor_name: Granite Row Recordings
+    vendor_id: GRNT
+    uid: 3e85e99e-53be-4107-96fd-e24525f68d64
+    dvid: 10008477
+    title: "Heatwave"
+    tags: [indie, summer, upbeat, guitar, pop]
+    nid: 90014166
+  - vendor_name: Granite Row Recordings
+    vendor_id: GRNT
+    uid: c5d0b612-0963-489d-9b66-5344285da9b8
+    dvid: 10000305
+    title: "Wrong Side of the River"
+    tags: [country, americana, warm, guitar]
+    nid: 90019049
+  - vendor_name: Granite Row Recordings
+    vendor_id: GRNT
+    uid: 5c93e8a2-88a0-412d-a9e9-6b3aef748b0e
+    dvid: 10008068
+    title: "Nobody's Home"
+    tags: [rock, loud, fast, angry]
+    nid: 90017793
+  - vendor_name: Eastgate Audio Partners
+    vendor_id: ESTG
+    uid: 87bc1937-f2b8-4902-99ea-d48b8efa5b93
+    dvid: 10007152
+    title: "August 14"
+    tags: [acoustic, folk, sad, slow, night]
+    nid: 90019359
+  - vendor_name: Granite Row Recordings
+    vendor_id: GRNT
+    uid: faa20e75-03c0-4213-86f9-d1fbee12c609
+    dvid: 10002203
+    title: "Limestone"
+    tags: [acoustic, folk, slow, warm]
+    nid: 90015186

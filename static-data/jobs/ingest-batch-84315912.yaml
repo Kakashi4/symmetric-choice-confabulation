@@ -1,0 +1,31 @@
+name: ingest_full_20261119_84315912_SM_Ops_1951
+job_id: ingest-batch-84315912
+reason: INGESTION
+client_id: SM-Ops-1951
+rows_count: 4000
+submit_time: "Thu 2026-11-19 20:50Z"
+start_time: "Thu 2026-11-19 21:30Z"
+est_processing_time: "1h 30m"
+end_time: null
+status:
+  queue: helix-catalog-ingestion-queue-Aspen_HELIX_Ingestion_Regular
+  state: running
+  reported_time: Thu 2026-11-19 21:30Z
+  details: null
+time_ingested: "2026-11-19"
+rows_sample_count: 2
+rows_sample:
+  - vendor_name: Granite Row Recordings
+    vendor_id: GRNT
+    uid: 160161df-dc24-410c-a438-835704206bc4
+    dvid: 10000095
+    title: "Day Job"
+    tags: [punk, fast, loud, angry]
+    nid: 90018683
+  - vendor_name: Millbrook Sound
+    vendor_id: MLBK
+    uid: a86fe8e7-44ec-4643-a70d-f1c64d6a5a11
+    dvid: 10008311
+    title: "Crosswind"
+    tags: [rock, guitar, moody, slow]
+    nid: 90019711

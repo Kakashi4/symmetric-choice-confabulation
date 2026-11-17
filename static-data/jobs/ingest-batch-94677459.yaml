@@ -1,0 +1,38 @@
+name: ingest_full_20261119_94677459_Publishing_5632
+job_id: ingest-batch-94677459
+reason: INGESTION
+client_id: Publishing-5632
+rows_count: 4720
+submit_time: "Thu 2026-11-19 16:10Z"
+start_time: "Thu 2026-11-19 16:15Z"
+est_processing_time: "1h 40m"
+end_time: "Thu 2026-11-19 17:55Z"
+status:
+  queue: helix-catalog-ingestion-queue-Aspen_HELIX_Ingestion_Regular
+  state: completed
+  reported_time: Thu 2026-11-19 17:55Z
+  details: null
+time_ingested: "2026-11-19"
+rows_sample_count: 3
+rows_sample:
+  - vendor_name: Northfield Media
+    vendor_id: NFDM
+    uid: 82a48a10-0380-477b-8f57-5d8663c74967
+    dvid: 10009354
+    title: "Low Tide Season"
+    tags: [indie, lo-fi, slow, chill]
+    nid: 90019886
+  - vendor_name: Granite Row Recordings
+    vendor_id: GRNT
+    uid: 766cad3c-f542-41ce-9627-7c771bbdf814
+    dvid: 10002296
+    title: "Back Porch Light"
+    tags: [indie, acoustic, warm, night]
+    nid: 90012305
+  - vendor_name: Northfield Media
+    vendor_id: NFDM
+    uid: 77f5f0e3-7783-4510-b95c-6abc9f972c99
+    dvid: 10008075
+    title: "Commuter"
+    tags: [indie, lo-fi, upbeat, guitar]
+    nid: 90013924

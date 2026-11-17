@@ -1,0 +1,38 @@
+name: ingest_full_20261119_79592112_Publishing_4602
+job_id: ingest-batch-79592112
+reason: INGESTION
+client_id: Publishing-4602
+rows_count: 6300
+submit_time: "Thu 2026-11-19 18:15Z"
+start_time: "Thu 2026-11-19 21:15Z"
+est_processing_time: "1h 56m"
+end_time: null
+status:
+  queue: helix-catalog-ingestion-queue-Aspen_HELIX_Ingestion_Regular
+  state: running
+  reported_time: Thu 2026-11-19 21:15Z
+  details: null
+time_ingested: "2026-11-19"
+rows_sample_count: 3
+rows_sample:
+  - vendor_name: Copperleaf Media
+    vendor_id: CPLF
+    uid: 621634c6-8523-417d-ad9e-e453e0e7c8ba
+    dvid: 10003122
+    title: "Out of Practice"
+    tags: [indie, lo-fi, sad, chill]
+    nid: 90012430
+  - vendor_name: Northfield Media
+    vendor_id: NFDM
+    uid: b5787c11-e10d-428c-a43d-89b886815062
+    dvid: 10002042
+    title: "Rental Car"
+    tags: [indie, guitar, upbeat, summer]
+    nid: 90012841
+  - vendor_name: Northfield Media
+    vendor_id: NFDM
+    uid: fd7478c4-2274-4e81-aef7-189992b1c110
+    dvid: 10006245
+    title: "Polaroid"
+    tags: [pop, chill, synth, lo-fi]
+    nid: 90019802

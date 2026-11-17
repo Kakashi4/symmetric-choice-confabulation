@@ -1,0 +1,38 @@
+name: ingest_full_20261119_28938468_Publishing_6417
+job_id: ingest-batch-28938468
+reason: INGESTION
+client_id: Publishing-6417
+rows_count: 3810
+submit_time: "Thu 2026-11-19 17:30Z"
+start_time: "Thu 2026-11-19 17:35Z"
+est_processing_time: "1h 28m"
+end_time: "Thu 2026-11-19 19:03Z"
+status:
+  queue: helix-catalog-ingestion-queue-Aspen_HELIX_Ingestion_HighPriority
+  state: completed
+  reported_time: Thu 2026-11-19 19:03Z
+  details: null
+time_ingested: "2026-11-19"
+rows_sample_count: 3
+rows_sample:
+  - vendor_name: Harbor Line Audio
+    vendor_id: HBLA
+    uid: 21eb6278-cd26-41a6-8d86-9360257273b4
+    dvid: 10003032
+    title: "Night Shift at the Diner"
+    tags: [rock, moody, slow, night]
+    nid: 90019194
+  - vendor_name: Stonebridge Music Services
+    vendor_id: STBG
+    uid: 00f95431-fb1e-44d5-bf95-68b5691070a9
+    dvid: 10004719
+    title: "Half a Mile from Here"
+    tags: [folk, acoustic, sad, slow]
+    nid: 90010263
+  - vendor_name: Harbor Line Audio
+    vendor_id: HBLA
+    uid: 1266313f-da4c-4c2a-9327-a5ef44aa4082
+    dvid: 10008825
+    title: "Radio Silence"
+    tags: [indie, moody, guitar, slow]
+    nid: 90018799

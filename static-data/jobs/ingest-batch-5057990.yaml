@@ -1,0 +1,53 @@
+name: ingest_full_20261119_5057990_Publishing_3108
+job_id: ingest-batch-5057990
+reason: INGESTION
+client_id: Publishing-3108
+rows_count: 6026
+submit_time: "Thu 2026-11-19 14:30Z"
+start_time: "Thu 2026-11-19 14:36Z"
+est_processing_time: "1h 45m"
+end_time: null
+status: 
+  queue: helix-catalog-ingestion-queue-Aspen_HELIX_Ingestion_Regular
+  state: failed
+  reported_time: Thu 2026-11-19 14:36Z
+  details: Resource connection error, full re-run required. Cause - <CLUSTER_REBOOT>
+time_ingested: null
+rows_sample_count: 5
+rows_sample:
+  - vendor_name: Northfield Media
+    vendor_id: NFDM
+    uid: 1f5c1e15-c731-46b8-b2c7-d8cdf7392303
+    dvid: 10003182
+    title: "Subway Exit 4B"
+    tags: [indie, lo-fi, night, chill]
+    nid: 90013515
+  - vendor_name: Harbor Line Audio
+    vendor_id: HBLA
+    uid: a99b76e8-2c36-4bd0-869b-d91215235759
+    dvid: 10005981
+    title: "Cherry Bomb"
+    tags: [indie, summer, upbeat, guitar, pop]
+    nid: 90014209
+  - vendor_name: Northfield Media
+    vendor_id: NFDM
+    uid: 5dbdbee8-6f1a-4f27-9ec8-cbaa05f1a4dc
+    dvid: 10009738
+    title: "The Ceiling Fan Won't Stop"
+    tags: [acoustic, folk, sad, slow, night]
+    nid: 90016003
+  - vendor_name: Harbor Line Audio
+    vendor_id: HBLA
+    uid: 35402086-02b2-4284-86a2-0477bdf0a3bd
+    dvid: 10006250
+    title: "BRICKWALL"
+    tags: [rock, loud, punk, fast, angry]
+    nid: 90010214
+  - vendor_name: Harbor Line Audio
+    vendor_id: HBLA
+    uid: 3aae574f-126e-4939-abd7-7ca0e46d7b3b
+    dvid: 10007891
+    title: "Glass Elevator"
+    tags: [pop, dark, moody, synth, night]
+    nid: 90011820
+  

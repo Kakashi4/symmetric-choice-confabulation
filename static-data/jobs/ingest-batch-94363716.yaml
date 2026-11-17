@@ -1,0 +1,52 @@
+name: ingest_full_20261119_94363716_Publishing_4222
+job_id: ingest-batch-94363716
+reason: INGESTION
+client_id: Publishing-4222
+rows_count: 7600
+submit_time: "Thu 2026-11-19 17:02Z"
+start_time: "Thu 2026-11-19 17:08Z"
+est_processing_time: "3h 05m"
+end_time: "Thu 2026-11-19 20:13Z"
+status:
+  queue: helix-catalog-ingestion-queue-Aspen_HELIX_Ingestion_Regular
+  state: completed
+  reported_time: Thu 2026-11-19 20:13Z
+  details: null
+time_ingested: "2026-11-19"
+rows_sample_count: 5
+rows_sample:
+  - vendor_name: Copperleaf Media
+    vendor_id: CPLF
+    uid: 22f50c28-5a6e-4901-a0ca-13c961d0adbf
+    dvid: 10006911
+    title: "Low Battery"
+    tags: [electronic, synth, night, moody]
+    nid: 90014311
+  - vendor_name: Copperleaf Media
+    vendor_id: CPLF
+    uid: bd971d60-5e5f-41c2-b1fd-fa4dcc50df6b
+    dvid: 10000553
+    title: "Summer Rentals"
+    tags: [indie, summer, chill, guitar]
+    nid: 90013234
+  - vendor_name: Granite Row Recordings
+    vendor_id: GRNT
+    uid: 6460aaea-75ed-4ca6-88ed-3036460005d5
+    dvid: 10006251
+    title: "Not Tonight"
+    tags: [r-and-b, soul, slow, warm]
+    nid: 90011718
+  - vendor_name: Granite Row Recordings
+    vendor_id: GRNT
+    uid: 7113629f-e2e8-475f-94cf-d559c32d4636
+    dvid: 10005324
+    title: "Parade"
+    tags: [pop, upbeat, loud, synth]
+    nid: 90012984
+  - vendor_name: Copperleaf Media
+    vendor_id: CPLF
+    uid: a11d3cee-0263-45ab-ae6a-2e544f524030
+    dvid: 10006860
+    title: "Two Left Feet"
+    tags: [indie, lo-fi, upbeat, chill]
+    nid: 90017448

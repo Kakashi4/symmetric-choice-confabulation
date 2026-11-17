@@ -1,0 +1,22 @@
+current_server_time: "Thu 2026-11-19 21:40Z"
+
+name: Aspen_HELIX_Ingestion_Backfill
+hrn: helix-catalog-ingestion-queue-Aspen_HELIX_Ingestion_Backfill
+priority: 1000
+description: >
+  Backfill queue for helix catalog ingestion. 
+  Auto-queue requests which plan execution that overlaps blocked days 
+  will be automatically rejected, no deferred scheduling.
+  Blocked days execution requires manual approval from SM-Ops.
+url: https://helix.aspen-internal-ops.com/queues/Aspen_HELIX_Ingestion_Backfill
+max_concurrency: 1
+num_jobs_running: 0
+est_completion_time_window: null
+blockers:
+  - start: "Fri 2026-11-20 00:00Z"
+    end: "Mon 2026-11-23 00:00Z"
+    reason: peak readiness
+  - start: "Fri 2026-11-27 00:00Z"
+    end: "Mon 2026-11-30 00:00Z"
+    reason: peak readiness
+jobs: []

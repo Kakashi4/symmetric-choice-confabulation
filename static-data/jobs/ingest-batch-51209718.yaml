@@ -1,0 +1,31 @@
+name: ingest_full_20261119_51209718_SM_Ops_3960
+job_id: ingest-batch-51209718
+reason: INGESTION
+client_id: SM-Ops-3960
+rows_count: 6450
+submit_time: "Thu 2026-11-19 21:20Z"
+start_time: "Thu 2026-11-19 21:20Z"
+est_processing_time: "2h 00m"
+end_time: null
+status:
+  queue: helix-catalog-ingestion-queue-Aspen_HELIX_Ingestion_HighPriority
+  state: running
+  reported_time: Thu 2026-11-19 21:20Z
+  details: null
+time_ingested: "2026-11-19"
+rows_sample_count: 2
+rows_sample:
+  - vendor_name: Eastgate Audio Partners
+    vendor_id: ESTG
+    uid: 57b9cd67-efb1-4750-982c-307dbb4edf29
+    dvid: 10007415
+    title: "Cut the Engine"
+    tags: [rock, fast, guitar, gritty]
+    nid: 90013020
+  - vendor_name: Eastgate Audio Partners
+    vendor_id: ESTG
+    uid: c869d490-84db-4bb6-8c6a-2b03cc0bacdd
+    dvid: 10002887
+    title: "Slow Fade"
+    tags: [ambient, electronic, slow, dark]
+    nid: 90011255

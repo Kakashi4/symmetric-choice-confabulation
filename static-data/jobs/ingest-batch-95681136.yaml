@@ -1,0 +1,24 @@
+name: ingest_full_20261119_95681136_Publishing_8553
+job_id: ingest-batch-95681136
+reason: INGESTION
+client_id: Publishing-8553
+rows_count: 3620
+submit_time: "Thu 2026-11-19 21:30Z"
+start_time: "Thu 2026-11-19 21:35Z"
+est_processing_time: "1h 25m"
+end_time: null
+status:
+  queue: helix-catalog-ingestion-queue-Aspen_HELIX_Ingestion_Regular
+  state: running
+  reported_time: Thu 2026-11-19 21:35Z
+  details: null
+time_ingested: "2026-11-19"
+rows_sample_count: 1
+rows_sample:
+  - vendor_name: Larkspur Audio
+    vendor_id: LRKS
+    uid: 7d218f79-b9f2-4b40-be64-05b498fe353b
+    dvid: 10001546
+    title: "Watch the Door"
+    tags: [dark, moody, slow, synth]
+    nid: 90018406

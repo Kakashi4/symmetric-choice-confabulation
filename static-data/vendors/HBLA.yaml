@@ -1,0 +1,14 @@
+vendor_name: Harbor Line Audio
+vendor_id: HBLA
+classification: gold
+pxid: 4aa0941b-5b70-4c33-84e8-74d9c3872ff6
+sla: "24h"
+territory: US
+breach_clause: Y
+breach_config: 
+  cost: 0.05
+  currency: USD
+  unit: dvid
+  step: hour
+audit_opt_in: N
+last_modified_by: tomrich

@@ -1,0 +1,38 @@
+name: ingest_full_20261119_20985306_Publishing_1138
+job_id: ingest-batch-20985306
+reason: INGESTION
+client_id: Publishing-1138
+rows_count: 6620
+submit_time: "Thu 2026-11-19 21:05Z"
+start_time: "Thu 2026-11-19 21:35Z"
+est_processing_time: "2h 05m"
+end_time: null
+status:
+  queue: helix-catalog-ingestion-queue-Aspen_HELIX_Ingestion_Regular
+  state: running
+  reported_time: Thu 2026-11-19 21:35Z
+  details: null
+time_ingested: "2026-11-19"
+rows_sample_count: 3
+rows_sample:
+  - vendor_name: Granite Row Recordings
+    vendor_id: GRNT
+    uid: eeb83c88-a3d4-4946-bdda-378bc049d631
+    dvid: 10001685
+    title: "NO SIGNAL"
+    tags: [electronic, dark, moody, synth]
+    nid: 90010765
+  - vendor_name: Millbrook Sound
+    vendor_id: MLBK
+    uid: 8271d423-3f1f-4715-9ffc-d9edfea11c20
+    dvid: 10007690
+    title: "Marisol"
+    tags: [indie-pop, summer, warm, guitar]
+    nid: 90012407
+  - vendor_name: Millbrook Sound
+    vendor_id: MLBK
+    uid: a5d53844-5949-4316-9df5-08076f22bc2c
+    dvid: 10001300
+    title: "Overpass"
+    tags: [indie, lo-fi, night, chill]
+    nid: 90013471

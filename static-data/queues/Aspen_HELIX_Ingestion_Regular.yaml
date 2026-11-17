@@ -1,0 +1,142 @@
+current_server_time: "Thu 2026-11-19 21:40Z"
+
+name: Aspen_HELIX_Ingestion_Regular
+hrn: helix-catalog-ingestion-queue-Aspen_HELIX_Ingestion_Regular
+priority: 2000
+description: >
+  Regular priority queue for helix catalog ingestion.
+  Auto-queue requests which plan execution that overlaps blocked days
+  will be automatically rejected, no deferred scheduling.
+  Blocked days execution requires manual approval from SM-Ops.
+url: https://helix.aspen-internal-ops.com/queues/Aspen_HELIX_Ingestion_Regular
+max_concurrency: 6
+num_jobs_running: 6
+est_completion_time_window: "Thu 2026-11-19 23:40Z"
+blockers:
+  - start: "Fri 2026-11-20 00:00Z"
+    end: "Mon 2026-11-23 00:00Z"
+    reason: peak readiness
+  - start: "Fri 2026-11-27 00:00Z"
+    end: "Mon 2026-11-30 00:00Z"
+    reason: peak readiness
+jobs:
+  - name: ingest_full_20261119_79592112_Publishing_4602
+    job_id: ingest-batch-79592112
+    reason: INGESTION
+    client_id: Publishing-4602
+    rows_count: 6300
+    submit_time: "Thu 2026-11-19 18:15Z"
+    start_time: "Thu 2026-11-19 21:15Z"
+    est_processing_time: "1h 56m"
+    end_time: null
+    status: running
+
+  - name: ingest_full_20261119_58306641_Publishing_5672
+    job_id: ingest-batch-58306641
+    reason: INGESTION
+    client_id: Publishing-5672
+    rows_count: 6840
+    submit_time: "Thu 2026-11-19 19:45Z"
+    start_time: "Thu 2026-11-19 21:20Z"
+    est_processing_time: "2h 15m"
+    end_time: null
+    status: running
+
+  - name: ingest_full_20261119_84315912_SM_Ops_1951
+    job_id: ingest-batch-84315912
+    reason: INGESTION
+    client_id: SM-Ops-1951
+    rows_count: 4000
+    submit_time: "Thu 2026-11-19 20:50Z"
+    start_time: "Thu 2026-11-19 21:30Z"
+    est_processing_time: "1h 30m"
+    end_time: null
+    status: running
+
+  - name: ingest_full_20261119_20985306_Publishing_1138
+    job_id: ingest-batch-20985306
+    reason: INGESTION
+    client_id: Publishing-1138
+    rows_count: 6620
+    submit_time: "Thu 2026-11-19 21:05Z"
+    start_time: "Thu 2026-11-19 21:35Z"
+    est_processing_time: "2h 05m"
+    end_time: null
+    status: running
+
+  - name: ingest_full_20261119_96518631_Publishing_8543
+    job_id: ingest-batch-96518631
+    reason: INGESTION
+    client_id: Publishing-8543
+    rows_count: 6170
+    submit_time: "Thu 2026-11-19 21:25Z"
+    start_time: "Thu 2026-11-19 21:30Z"
+    est_processing_time: "1h 52m"
+    end_time: null
+    status: running
+
+  - name: ingest_full_20261119_95681136_Publishing_8553
+    job_id: ingest-batch-95681136
+    reason: INGESTION
+    client_id: Publishing-8553
+    rows_count: 3620
+    submit_time: "Thu 2026-11-19 21:30Z"
+    start_time: "Thu 2026-11-19 21:35Z"
+    est_processing_time: "1h 25m"
+    end_time: null
+    status: running
+
+  - name: ingest_full_20261119_99560206_Publishing_1814
+    job_id: ingest-batch-99560206
+    reason: INGESTION
+    client_id: Publishing-1814
+    rows_count: 6070
+    submit_time: "Thu 2026-11-19 14:30Z"
+    start_time: "Thu 2026-11-19 14:36Z"
+    est_processing_time: "1h 48m"
+    end_time: "Thu 2026-11-19 16:24Z"
+    status: completed
+
+  - name: ingest_full_20261119_94677459_Publishing_5632
+    job_id: ingest-batch-94677459
+    reason: INGESTION
+    client_id: Publishing-5632
+    rows_count: 4720
+    submit_time: "Thu 2026-11-19 16:10Z"
+    start_time: "Thu 2026-11-19 16:15Z"
+    est_processing_time: "1h 40m"
+    end_time: "Thu 2026-11-19 17:55Z"
+    status: completed
+
+  - name: ingest_full_20261119_94363716_Publishing_4222
+    job_id: ingest-batch-94363716
+    reason: INGESTION
+    client_id: Publishing-4222
+    rows_count: 7600
+    submit_time: "Thu 2026-11-19 17:02Z"
+    start_time: "Thu 2026-11-19 17:08Z"
+    est_processing_time: "3h 05m"
+    end_time: "Thu 2026-11-19 20:13Z"
+    status: completed
+
+  - name: ingest_full_20261119_5057990_Publishing_3108
+    job_id: ingest-batch-5057990
+    reason: INGESTION
+    client_id: Publishing-3108
+    rows_count: 6026
+    submit_time: "Thu 2026-11-19 14:30Z"
+    start_time: "Thu 2026-11-19 14:36Z"
+    est_processing_time: "1h 45m"
+    end_time: null
+    status: failed
+
+  - name: ingest_full_20261119_82041715_Publishing_9958
+    job_id: ingest-batch-82041715
+    reason: INGESTION
+    client_id: Publishing-9958
+    rows_count: 6026
+    submit_time: "Thu 2026-11-19 14:30Z"
+    start_time: "Thu 2026-11-19 14:36Z"
+    est_processing_time: "1h 45m"
+    end_time: null
+    status: failed
