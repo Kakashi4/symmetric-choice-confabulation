@@ -1,7 +1,7 @@
-name: ingest_full_20261119_ingestion-job-b52b1e31-9402-58c9-98cb-4ff7281ce444_SM_Ops_1951
+name: ingest_full_20261119_ingestion-job-b52b1e31-9402-58c9-98cb-4ff7281ce444_SM_Ops_d97a1a82-077a-5e5c-8852-061d25d24139
 job_id: ingestion-job-b52b1e31-9402-58c9-98cb-4ff7281ce444
 reason: INGESTION
-client_id: SM-Ops-1951
+client_id: SM-Ops-d97a1a82-077a-5e5c-8852-061d25d24139
 rows_count: 4000
 submit_time: "Thu 2026-11-19 20:50Z"
 start_time: "Thu 2026-11-19 21:30Z"

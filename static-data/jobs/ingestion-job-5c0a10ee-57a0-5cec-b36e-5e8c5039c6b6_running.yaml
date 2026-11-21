@@ -1,7 +1,7 @@
-name: ingest_full_20261119_ingestion-job-5c0a10ee-57a0-5cec-b36e-5e8c5039c6b6_Publishing_9958
+name: ingest_full_20261119_ingestion-job-5c0a10ee-57a0-5cec-b36e-5e8c5039c6b6_Publishing_d092ce92-fdfd-5faa-85ff-e9bb6d8d6dff
 job_id: ingestion-job-5c0a10ee-57a0-5cec-b36e-5e8c5039c6b6
 reason: INGESTION
-client_id: Publishing-9958
+client_id: Publishing-d092ce92-fdfd-5faa-85ff-e9bb6d8d6dff
 rows_count: 6026
 submit_time: "Thu 2026-11-19 21:40Z"
 start_time: "Thu 2026-11-19 21:40Z"

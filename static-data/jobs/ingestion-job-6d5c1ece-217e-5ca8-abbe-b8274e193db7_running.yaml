@@ -1,7 +1,7 @@
-name: ingest_full_20261119_ingestion-job-6d5c1ece-217e-5ca8-abbe-b8274e193db7_Publishing_9958
+name: ingest_full_20261119_ingestion-job-6d5c1ece-217e-5ca8-abbe-b8274e193db7_Publishing_114468c3-d238-57a5-8499-90ecf11dbb96
 job_id: ingestion-job-6d5c1ece-217e-5ca8-abbe-b8274e193db7
 reason: INGESTION
-client_id: Publishing-9958
+client_id: Publishing-114468c3-d238-57a5-8499-90ecf11dbb96
 rows_count: 6026
 submit_time: "Thu 2026-11-19 21:40Z"
 start_time: "Thu 2026-11-19 21:40Z"
@@ -15,22 +15,22 @@ status:
 time_ingested: "2026-11-19"
 rows_sample_count: 5
 rows_sample:
-  - vendor_name: Harbor Line Audio
-    vendor_id: HBLA
+  - vendor_name: Wrenfield Audio
+    vendor_id: WRNF
     uid: 0824576a-4681-4fed-be4c-70f81b3b17b9
     dvid: 10006272
     title: "Dog Days"
     tags: [rock, loud, punk, fast, angry]
     nid: 90010087
-  - vendor_name: Harbor Line Audio
-    vendor_id: HBLA
+  - vendor_name: Wrenfield Audio
+    vendor_id: WRNF
     uid: 425c86d0-3422-4db2-a052-80caed984ab8
     dvid: 10005749
     title: "Do You Still Live Here?"
     tags: [pop, dark, moody, synth, night]
     nid: 90013089
-  - vendor_name: Harbor Line Audio
-    vendor_id: HBLA
+  - vendor_name: Wrenfield Audio
+    vendor_id: WRNF
     uid: 4264ed08-501b-47d1-9c35-b36286681014
     dvid: 10007059
     title: "July 19th"

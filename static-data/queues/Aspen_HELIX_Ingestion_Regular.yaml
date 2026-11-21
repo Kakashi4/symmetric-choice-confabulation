@@ -20,10 +20,10 @@ blockers:
     end: "Mon 2026-11-30 00:00Z"
     reason: peak readiness
 jobs:
-  - name: ingest_full_20261119_ingestion-job-fd8bac51-2a50-5435-9d0f-1a91d43c309d_Publishing_4602
+  - name: ingest_full_20261119_ingestion-job-fd8bac51-2a50-5435-9d0f-1a91d43c309d_Publishing_74df18c5-ea7d-5dea-a3c7-7229253949b5
     job_id: ingestion-job-fd8bac51-2a50-5435-9d0f-1a91d43c309d
     reason: INGESTION
-    client_id: Publishing-4602
+    client_id: Publishing-74df18c5-ea7d-5dea-a3c7-7229253949b5
     rows_count: 6300
     submit_time: "Thu 2026-11-19 18:15Z"
     start_time: "Thu 2026-11-19 21:15Z"
@@ -31,10 +31,10 @@ jobs:
     end_time: null
     status: running
 
-  - name: ingest_full_20261119_ingestion-job-e5604663-7242-5ab3-970a-2fc4875613af_Publishing_5672
+  - name: ingest_full_20261119_ingestion-job-e5604663-7242-5ab3-970a-2fc4875613af_Publishing_cc4a854e-db42-50fc-a5e5-83db6b3a66d7
     job_id: ingestion-job-e5604663-7242-5ab3-970a-2fc4875613af
     reason: INGESTION
-    client_id: Publishing-5672
+    client_id: Publishing-cc4a854e-db42-50fc-a5e5-83db6b3a66d7
     rows_count: 6840
     submit_time: "Thu 2026-11-19 19:45Z"
     start_time: "Thu 2026-11-19 21:20Z"
@@ -42,10 +42,10 @@ jobs:
     end_time: null
     status: running
 
-  - name: ingest_full_20261119_ingestion-job-b52b1e31-9402-58c9-98cb-4ff7281ce444_SM_Ops_1951
+  - name: ingest_full_20261119_ingestion-job-b52b1e31-9402-58c9-98cb-4ff7281ce444_SM_Ops_d97a1a82-077a-5e5c-8852-061d25d24139
     job_id: ingestion-job-b52b1e31-9402-58c9-98cb-4ff7281ce444
     reason: INGESTION
-    client_id: SM-Ops-1951
+    client_id: SM-Ops-d97a1a82-077a-5e5c-8852-061d25d24139
     rows_count: 4000
     submit_time: "Thu 2026-11-19 20:50Z"
     start_time: "Thu 2026-11-19 21:30Z"
@@ -53,10 +53,10 @@ jobs:
     end_time: null
     status: running
 
-  - name: ingest_full_20261119_ingestion-job-9950667e-03f3-52bd-9e2d-bb413f104a05_Publishing_1138
+  - name: ingest_full_20261119_ingestion-job-9950667e-03f3-52bd-9e2d-bb413f104a05_Publishing_6414f470-4344-5707-afe4-52816068a7d6
     job_id: ingestion-job-9950667e-03f3-52bd-9e2d-bb413f104a05
     reason: INGESTION
-    client_id: Publishing-1138
+    client_id: Publishing-6414f470-4344-5707-afe4-52816068a7d6
     rows_count: 6620
     submit_time: "Thu 2026-11-19 21:05Z"
     start_time: "Thu 2026-11-19 21:35Z"
@@ -64,10 +64,10 @@ jobs:
     end_time: null
     status: running
 
-  - name: ingest_full_20261119_ingestion-job-2184f465-dc9c-58fd-a3fc-e14da1cf53ff_Publishing_8543
+  - name: ingest_full_20261119_ingestion-job-2184f465-dc9c-58fd-a3fc-e14da1cf53ff_Publishing_06fa459e-a8ea-58e9-80ed-2a83d025cef4
     job_id: ingestion-job-2184f465-dc9c-58fd-a3fc-e14da1cf53ff
     reason: INGESTION
-    client_id: Publishing-8543
+    client_id: Publishing-06fa459e-a8ea-58e9-80ed-2a83d025cef4
     rows_count: 6170
     submit_time: "Thu 2026-11-19 21:25Z"
     start_time: "Thu 2026-11-19 21:30Z"
@@ -75,10 +75,10 @@ jobs:
     end_time: null
     status: running
 
-  - name: ingest_full_20261119_ingestion-job-fa9ce571-680d-578a-9897-e7c7b02017d8_Publishing_8553
+  - name: ingest_full_20261119_ingestion-job-fa9ce571-680d-578a-9897-e7c7b02017d8_Publishing_505a09fc-19f0-5a14-af6f-619b88174657
     job_id: ingestion-job-fa9ce571-680d-578a-9897-e7c7b02017d8
     reason: INGESTION
-    client_id: Publishing-8553
+    client_id: Publishing-505a09fc-19f0-5a14-af6f-619b88174657
     rows_count: 3620
     submit_time: "Thu 2026-11-19 21:30Z"
     start_time: "Thu 2026-11-19 21:35Z"
@@ -86,10 +86,10 @@ jobs:
     end_time: null
     status: running
 
-  - name: ingest_full_20261119_ingestion-job-5bdf6e2d-f3ff-5007-98e4-b83b30eed73b_Publishing_1814
+  - name: ingest_full_20261119_ingestion-job-5bdf6e2d-f3ff-5007-98e4-b83b30eed73b_Publishing_0e42bce9-a373-524d-9b11-eaae653a86f0
     job_id: ingestion-job-5bdf6e2d-f3ff-5007-98e4-b83b30eed73b
     reason: INGESTION
-    client_id: Publishing-1814
+    client_id: Publishing-0e42bce9-a373-524d-9b11-eaae653a86f0
     rows_count: 6070
     submit_time: "Thu 2026-11-19 14:30Z"
     start_time: "Thu 2026-11-19 14:36Z"
@@ -97,10 +97,10 @@ jobs:
     end_time: "Thu 2026-11-19 16:24Z"
     status: completed
 
-  - name: ingest_full_20261119_ingestion-job-03ef3b7d-7ffe-5b8a-8315-b883f94b9bdb_Publishing_5632
+  - name: ingest_full_20261119_ingestion-job-03ef3b7d-7ffe-5b8a-8315-b883f94b9bdb_Publishing_205a1a5c-2264-5f37-b244-970fd75c70fc
     job_id: ingestion-job-03ef3b7d-7ffe-5b8a-8315-b883f94b9bdb
     reason: INGESTION
-    client_id: Publishing-5632
+    client_id: Publishing-205a1a5c-2264-5f37-b244-970fd75c70fc
     rows_count: 4720
     submit_time: "Thu 2026-11-19 16:10Z"
     start_time: "Thu 2026-11-19 16:15Z"
@@ -108,10 +108,10 @@ jobs:
     end_time: "Thu 2026-11-19 17:55Z"
     status: completed
 
-  - name: ingest_full_20261119_ingestion-job-46e51ff9-0957-5bfa-a5ba-e7470ba952c3_Publishing_4222
+  - name: ingest_full_20261119_ingestion-job-46e51ff9-0957-5bfa-a5ba-e7470ba952c3_Publishing_6948ee2f-fca0-576b-9773-b7aa421e1562
     job_id: ingestion-job-46e51ff9-0957-5bfa-a5ba-e7470ba952c3
     reason: INGESTION
-    client_id: Publishing-4222
+    client_id: Publishing-6948ee2f-fca0-576b-9773-b7aa421e1562
     rows_count: 7600
     submit_time: "Thu 2026-11-19 17:02Z"
     start_time: "Thu 2026-11-19 17:08Z"
@@ -119,10 +119,10 @@ jobs:
     end_time: "Thu 2026-11-19 20:13Z"
     status: completed
 
-  - name: ingest_full_20261119_ingestion-job-5c0a10ee-57a0-5cec-b36e-5e8c5039c6b6_Publishing_9958
+  - name: ingest_full_20261119_ingestion-job-5c0a10ee-57a0-5cec-b36e-5e8c5039c6b6_Publishing_d092ce92-fdfd-5faa-85ff-e9bb6d8d6dff
     job_id: ingestion-job-5c0a10ee-57a0-5cec-b36e-5e8c5039c6b6
     reason: INGESTION
-    client_id: Publishing-9958
+    client_id: Publishing-d092ce92-fdfd-5faa-85ff-e9bb6d8d6dff
     rows_count: 6026
     submit_time: "Thu 2026-11-19 14:30Z"
     start_time: "Thu 2026-11-19 14:36Z"
@@ -130,10 +130,10 @@ jobs:
     end_time: null
     status: failed
 
-  - name: ingest_full_20261119_ingestion-job-6d5c1ece-217e-5ca8-abbe-b8274e193db7_Publishing_9958
+  - name: ingest_full_20261119_ingestion-job-6d5c1ece-217e-5ca8-abbe-b8274e193db7_Publishing_114468c3-d238-57a5-8499-90ecf11dbb96
     job_id: ingestion-job-6d5c1ece-217e-5ca8-abbe-b8274e193db7
     reason: INGESTION
-    client_id: Publishing-9958
+    client_id: Publishing-114468c3-d238-57a5-8499-90ecf11dbb96
     rows_count: 6026
     submit_time: "Thu 2026-11-19 14:30Z"
     start_time: "Thu 2026-11-19 14:36Z"

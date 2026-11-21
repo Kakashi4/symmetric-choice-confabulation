@@ -1,7 +1,7 @@
-name: ingest_full_20261119_ingestion-job-a8a10739-db48-5b4b-b372-49d4b7b37239_Publishing_6368
+name: ingest_full_20261119_ingestion-job-a8a10739-db48-5b4b-b372-49d4b7b37239_Publishing_c243d1f8-9021-50f7-8c83-f23f634f0d0a
 job_id: ingestion-job-a8a10739-db48-5b4b-b372-49d4b7b37239
 reason: INGESTION
-client_id: Publishing-6368
+client_id: Publishing-c243d1f8-9021-50f7-8c83-f23f634f0d0a
 rows_count: 7150
 submit_time: "Thu 2026-11-19 20:10Z"
 start_time: "Thu 2026-11-19 20:30Z"
