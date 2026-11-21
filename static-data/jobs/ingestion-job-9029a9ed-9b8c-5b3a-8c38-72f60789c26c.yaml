@@ -1,5 +1,5 @@
-name: ingest_full_20261119_51209718_SM_Ops_3960
-job_id: ingest-batch-51209718
+name: ingest_full_20261119_ingestion-job-9029a9ed-9b8c-5b3a-8c38-72f60789c26c_SM_Ops_3960
+job_id: ingestion-job-9029a9ed-9b8c-5b3a-8c38-72f60789c26c
 reason: INGESTION
 client_id: SM-Ops-3960
 rows_count: 6450

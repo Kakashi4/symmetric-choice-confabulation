@@ -7,7 +7,7 @@ description: >
   High priority queue for helix catalog ingestion.
   Auto-queue requests which plan execution that overlaps blocked days
   will be automatically rejected, no deferred scheduling.
-  Blocked days execution requires manual approval from SM-Ops.
+  Jobs older than 24h will not be processed.
 url: https://helix.aspen-internal-ops.com/queues/Aspen_HELIX_Ingestion_HighPriority
 max_concurrency: 3
 num_jobs_running: 3
@@ -20,8 +20,8 @@ blockers:
     end: "Mon 2026-11-30 00:00Z"
     reason: peak readiness
 jobs:
-  - name: ingest_full_20261119_50974113_Publishing_8324
-    job_id: ingest-batch-50974113
+  - name: ingest_full_20261119_ingestion-job-8efc54e8-e9fe-5e76-98ef-62b55db6ff14_Publishing_8324
+    job_id: ingestion-job-8efc54e8-e9fe-5e76-98ef-62b55db6ff14
     reason: INGESTION
     client_id: Publishing-8324
     rows_count: 8598
@@ -31,8 +31,8 @@ jobs:
     end_time: null
     status: running
 
-  - name: ingest_full_20261119_77205964_Publishing_6368
-    job_id: ingest-batch-77205964
+  - name: ingest_full_20261119_ingestion-job-a8a10739-db48-5b4b-b372-49d4b7b37239_Publishing_6368
+    job_id: ingestion-job-a8a10739-db48-5b4b-b372-49d4b7b37239
     reason: INGESTION
     client_id: Publishing-6368
     rows_count: 7150
@@ -42,8 +42,8 @@ jobs:
     end_time: null
     status: running
 
-  - name: ingest_full_20261119_51209718_SM_Ops_3960
-    job_id: ingest-batch-51209718
+  - name: ingest_full_20261119_ingestion-job-9029a9ed-9b8c-5b3a-8c38-72f60789c26c_SM_Ops_3960
+    job_id: ingestion-job-9029a9ed-9b8c-5b3a-8c38-72f60789c26c
     reason: INGESTION
     client_id: SM-Ops-3960
     rows_count: 6450
@@ -53,8 +53,8 @@ jobs:
     end_time: null
     status: running
 
-  - name: ingest_full_20261119_28938468_Publishing_6417
-    job_id: ingest-batch-28938468
+  - name: ingest_full_20261119_ingestion-job-e0f48b9f-5e98-5208-8525-004a2d18506a_Publishing_6417
+    job_id: ingestion-job-e0f48b9f-5e98-5208-8525-004a2d18506a
     reason: INGESTION
     client_id: Publishing-6417
     rows_count: 3810

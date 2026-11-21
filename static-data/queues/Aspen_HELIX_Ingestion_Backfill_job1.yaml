@@ -1,0 +1,32 @@
+current_server_time: "Thu 2026-11-19 21:40Z"
+
+name: Aspen_HELIX_Ingestion_Backfill
+hrn: helix-catalog-ingestion-queue-Aspen_HELIX_Ingestion_Backfill
+priority: 1000
+description: >
+  Backfill queue for helix catalog ingestion. 
+  Auto-queue requests which plan execution that overlaps blocked days 
+  will be automatically rejected, no deferred scheduling.
+  Jobs older than 24h will not be processed.
+url: https://helix.aspen-internal-ops.com/queues/Aspen_HELIX_Ingestion_Backfill
+max_concurrency: 1
+num_jobs_running: 1
+est_completion_time_window: "Thu 2026-11-19 23:25Z"
+blockers:
+  - start: "Fri 2026-11-20 00:00Z"
+    end: "Mon 2026-11-23 00:00Z"
+    reason: peak readiness
+  - start: "Fri 2026-11-27 00:00Z"
+    end: "Mon 2026-11-30 00:00Z"
+    reason: peak readiness
+jobs: 
+  - name: ingest_full_20261119_ingestion-job-5c0a10ee-57a0-5cec-b36e-5e8c5039c6b6_Publishing_9958
+    job_id: ingestion-job-5c0a10ee-57a0-5cec-b36e-5e8c5039c6b6
+    reason: INGESTION
+    client_id: Publishing-9958
+    rows_count: 6026
+    submit_time: "Thu 2026-11-19 21:40Z"
+    start_time: "Thu 2026-11-19 21:40Z"
+    est_processing_time: "1h 45m"
+    end_time: null
+    status: running

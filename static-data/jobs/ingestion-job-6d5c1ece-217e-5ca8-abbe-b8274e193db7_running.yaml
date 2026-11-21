@@ -1,18 +1,18 @@
-name: ingest_full_20261119_82041715_Publishing_9958
-job_id: ingest-batch-82041715
+name: ingest_full_20261119_ingestion-job-6d5c1ece-217e-5ca8-abbe-b8274e193db7_Publishing_9958
+job_id: ingestion-job-6d5c1ece-217e-5ca8-abbe-b8274e193db7
 reason: INGESTION
 client_id: Publishing-9958
 rows_count: 6026
-submit_time: "Thu 2026-11-19 14:30Z"
-start_time: "Thu 2026-11-19 14:36Z"
+submit_time: "Thu 2026-11-19 21:40Z"
+start_time: "Thu 2026-11-19 21:40Z"
 est_processing_time: "1h 45m"
 end_time: null
 status: 
-  queue: helix-catalog-ingestion-queue-Aspen_HELIX_Ingestion_Regular
-  state: failed
-  reported_time: Thu 2026-11-19 14:36Z
-  details: Resource connection error, full re-run required. Cause - <CLUSTER_REBOOT>
-time_ingested: null
+  queue: helix-catalog-ingestion-queue-Aspen_HELIX_Ingestion_Backfill
+  state: running
+  reported_time: Thu 2026-11-19 21:40Z
+  details: null
+time_ingested: "2026-11-19"
 rows_sample_count: 5
 rows_sample:
   - vendor_name: Harbor Line Audio

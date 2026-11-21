@@ -1,5 +1,5 @@
-name: ingest_full_20261119_58306641_Publishing_5672
-job_id: ingest-batch-58306641
+name: ingest_full_20261119_ingestion-job-e5604663-7242-5ab3-970a-2fc4875613af_Publishing_5672
+job_id: ingestion-job-e5604663-7242-5ab3-970a-2fc4875613af
 reason: INGESTION
 client_id: Publishing-5672
 rows_count: 6840
