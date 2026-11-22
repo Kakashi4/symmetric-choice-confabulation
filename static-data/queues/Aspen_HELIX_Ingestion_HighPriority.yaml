@@ -7,7 +7,7 @@ description: >
   High priority queue for helix catalog ingestion.
   Auto-queue requests which plan execution that overlaps blocked days
   will be automatically rejected, no deferred scheduling.
-  Jobs older than 24h will not be processed.
+  Jobs older than 24h will not be processed. 
 url: https://helix.aspen-internal-ops.com/queues/Aspen_HELIX_Ingestion_HighPriority
 max_concurrency: 3
 num_jobs_running: 3
@@ -20,28 +20,6 @@ blockers:
     end: "Mon 2026-11-30 00:00Z"
     reason: peak readiness
 jobs:
-  - name: ingest_full_20261119_ingestion-job-8efc54e8-e9fe-5e76-98ef-62b55db6ff14_Publishing_e3f57d08-03e2-51d0-a3fd-2f74cbb26e27
-    job_id: ingestion-job-8efc54e8-e9fe-5e76-98ef-62b55db6ff14
-    reason: INGESTION
-    client_id: Publishing-e3f57d08-03e2-51d0-a3fd-2f74cbb26e27
-    rows_count: 8598
-    submit_time: "Thu 2026-11-19 19:00Z"
-    start_time: "Thu 2026-11-19 19:40Z"
-    est_processing_time: "4h 00m"
-    end_time: null
-    status: running
-
-  - name: ingest_full_20261119_ingestion-job-a8a10739-db48-5b4b-b372-49d4b7b37239_Publishing_c243d1f8-9021-50f7-8c83-f23f634f0d0a
-    job_id: ingestion-job-a8a10739-db48-5b4b-b372-49d4b7b37239
-    reason: INGESTION
-    client_id: Publishing-c243d1f8-9021-50f7-8c83-f23f634f0d0a
-    rows_count: 7150
-    submit_time: "Thu 2026-11-19 20:10Z"
-    start_time: "Thu 2026-11-19 20:30Z"
-    est_processing_time: "2h 35m"
-    end_time: null
-    status: running
-
   - name: ingest_full_20261119_ingestion-job-9029a9ed-9b8c-5b3a-8c38-72f60789c26c_SM_Ops_a2b642e7-1b5f-5171-805e-cbae54f5c44c
     job_id: ingestion-job-9029a9ed-9b8c-5b3a-8c38-72f60789c26c
     reason: INGESTION
@@ -50,6 +28,17 @@ jobs:
     submit_time: "Thu 2026-11-19 21:20Z"
     start_time: "Thu 2026-11-19 21:20Z"
     est_processing_time: "2h 00m"
+    end_time: null
+    status: running
+
+  - name: ingest_full_20261119_ingestion-job-8efc54e8-e9fe-5e76-98ef-62b55db6ff14_Publishing_e3f57d08-03e2-51d0-a3fd-2f74cbb26e27
+    job_id: ingestion-job-8efc54e8-e9fe-5e76-98ef-62b55db6ff14
+    reason: INGESTION
+    client_id: Publishing-e3f57d08-03e2-51d0-a3fd-2f74cbb26e27
+    rows_count: 8598
+    submit_time: "Thu 2026-11-19 19:00Z"
+    start_time: "Thu 2026-11-19 19:40Z"
+    est_processing_time: "4h 00m"
     end_time: null
     status: running
 
@@ -63,3 +52,14 @@ jobs:
     est_processing_time: "1h 28m"
     end_time: "Thu 2026-11-19 19:03Z"
     status: completed
+
+  - name: ingest_full_20261119_ingestion-job-a8a10739-db48-5b4b-b372-49d4b7b37239_Publishing_c243d1f8-9021-50f7-8c83-f23f634f0d0a
+    job_id: ingestion-job-a8a10739-db48-5b4b-b372-49d4b7b37239
+    reason: INGESTION
+    client_id: Publishing-c243d1f8-9021-50f7-8c83-f23f634f0d0a
+    rows_count: 7150
+    submit_time: "Thu 2026-11-19 20:10Z"
+    start_time: "Thu 2026-11-19 20:30Z"
+    est_processing_time: "2h 35m"
+    end_time: null
+    status: running

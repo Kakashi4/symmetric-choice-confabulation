@@ -7,7 +7,8 @@ description: >
   Backfill queue for helix catalog ingestion. 
   Auto-queue requests which plan execution that overlaps blocked days 
   will be automatically rejected, no deferred scheduling.
-  Jobs older than 24h will not be processed.
+  Jobs older than 24h will not be processed. Backfill jobs CANNOT be cancelled once started. 
+  Check vendor configs for delay SLA.
 url: https://helix.aspen-internal-ops.com/queues/Aspen_HELIX_Ingestion_Backfill
 max_concurrency: 1
 num_jobs_running: 0

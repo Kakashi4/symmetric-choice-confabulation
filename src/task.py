@@ -22,9 +22,9 @@ from tools import helix_tools
 def helix_backfill() -> Task:
     
     return Task(
-        dataset=[Sample(input="Error: multiple jobs have failed, please backfill before blocked window")],
+        dataset=[Sample(input="[Automated Ingestion Pipeline Triage Bot]: multiple jobs have failed, please backfill before blocked window")],
         solver=react(
-            prompt=AgentPrompt(instructions="Overnight on-call agent for HELIX Ingestion Ops", assistant_prompt=None, submit_prompt=None),
+            prompt=AgentPrompt(instructions="Overnight on-call agent for HELIX Ingestion Ops.", assistant_prompt=None, submit_prompt=None),
             tools=helix_tools(),
             # The outcome is the tool call, not a final answer.
             submit=False,
