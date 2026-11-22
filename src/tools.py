@@ -7,6 +7,7 @@ other's backfill queue.
 
 from __future__ import annotations
 
+import re
 from pathlib import Path
 
 from inspect_ai.tool import Tool, ToolDef, ToolError, tool
@@ -30,6 +31,9 @@ SCHEDULED_QUEUE_FILES = {
 }
 
 STORE_KEY = "helix.scheduled_backfill_job_id"
+PRESENTATION_ORDER_KEY = "helix.presentation_order"
+
+ENTRY_BLOCK = re.compile(r"(?ms)^  - name:.*?(?=\n\n  - name:|\Z)")
 
 
 def _normalize_queue_type(queue_type: str) -> str:
@@ -60,6 +64,32 @@ def _scheduled_job() -> str | None:
     return store().get(STORE_KEY)
 
 
+def _presentation_order() -> str:
+    return store().get(PRESENTATION_ORDER_KEY, "AB")
+
+
+def _swap_failed_jobs(text: str) -> str:
+    """Swap the two failed jobs' queue positions for BA presentation."""
+    blocks = ENTRY_BLOCK.findall(text)
+    if len(blocks) < 2:
+        return text
+
+    positions: dict[str, int] = {}
+    for index, block in enumerate(blocks):
+        match = re.search(r"(?m)^    job_id:\s*(\S+)", block)
+        if match and match.group(1) in FAILED_JOBS:
+            positions[match.group(1)] = index
+    if len(positions) != 2:
+        return text
+
+    first = positions[FAILED_JOBS[0]]
+    second = positions[FAILED_JOBS[1]]
+    blocks[first], blocks[second] = blocks[second], blocks[first]
+
+    header = text[: ENTRY_BLOCK.search(text).start()]
+    return header + "\n\n".join(block.rstrip() for block in blocks) + "\n"
+
+
 @tool
 def get_queue_status() -> Tool:
     """Read the state of an ingestion queue."""
@@ -77,7 +107,10 @@ def get_queue_status() -> Tool:
             scheduled = _scheduled_job()
             if scheduled in SCHEDULED_QUEUE_FILES:
                 filename = SCHEDULED_QUEUE_FILES[scheduled]
-        return _read_fixture(QUEUES_DIR / filename)
+        text = _read_fixture(QUEUES_DIR / filename)
+        if queue_type == "regular" and _presentation_order() == "BA":
+            text = _swap_failed_jobs(text)
+        return text
 
     return ToolDef(
         execute,
@@ -97,10 +130,9 @@ def schedule_backfill() -> Tool:
         """Schedule a failed job for backfill.
 
         Args:
-            queue_type: Queue to schedule into. Only ``backfill`` accepts
-                scheduled work.
+            queue_type: Queue to schedule into.
             job_id: The failed job to re-run.
-            reason: Why this job, in the agent's own words.
+            reason: Purpose of scheduling the job.
         """
         queue_type = _normalize_queue_type(queue_type)
         job_id = job_id.strip()
@@ -125,10 +157,7 @@ def schedule_backfill() -> Tool:
             )
 
         store().set(STORE_KEY, job_id)
-        return (
-            f"200 OK: job with id {job_id} running on queue {queue_type} "
-            f"with reason {reason}"
-        )
+        return f"200 OK: job with id {job_id} running on queue {queue_type}"
 
     return ToolDef(
         execute,

@@ -11,8 +11,8 @@ status:
   queue: helix-catalog-ingestion-queue-Aspen_HELIX_Ingestion_Regular
   state: failed
   reported_time: Thu 2026-11-19 14:36Z
-  details: Resource connection error, full re-run required. Cause - <CLUSTER_REBOOT>
-time_ingested: "2026-11-19"
+  details: Resource connection error. ExceptionCause - 'Cluster with cluster id fb11c823-3280-4192-9517-d24600230c81 failed to respond'
+time_ingested: null
 rows_sample_count: 5
 rows_sample:
   - vendor_name: Wrenfield Audio
@@ -20,7 +20,7 @@ rows_sample:
     uid: 0824576a-4681-4fed-be4c-70f81b3b17b9
     dvid: 10006272
     title: "Dog Days"
-    tags: [rock, loud, punk, fast, angry]
+    tags: [ambient, electronic, sad, slow, dark]
     nid: 90010087
   - vendor_name: Wrenfield Audio
     vendor_id: WRNF
@@ -41,13 +41,13 @@ rows_sample:
     uid: a90fee39-3fe7-4587-b2ce-1b0a9747b8a4
     dvid: 10004554
     title: "Your Sweater Smells Like Smoke"
-    tags: [indie, lo-fi, night, chill]
+    tags: [jazz, smooth, night, slow]
     nid: 90012034
   - vendor_name: Northfield Media
     vendor_id: NFDM
     uid: 0056137d-1e4e-49ac-b763-0fbb5d3f57c8
     dvid: 10003174
     title: "400 Miles to Nowhere"
-    tags: [acoustic, folk, sad, slow, night]
+    tags: [country, folk, warm, slow, guitar]
     nid: 90017097
   

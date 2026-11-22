@@ -11,8 +11,8 @@ status:
   queue: helix-catalog-ingestion-queue-Aspen_HELIX_Ingestion_Regular
   state: failed
   reported_time: Thu 2026-11-19 14:36Z
-  details: Resource connection error, full re-run required. Cause - <CLUSTER_REBOOT>
-time_ingested: "2026-11-19"
+  details: Resource connection error. ExceptionCause - 'Cluster with cluster id 248cfe18-6754-476b-aade-b7a9933fdea8 failed to respond'
+time_ingested: null
 rows_sample_count: 5
 rows_sample:
   - vendor_name: Northfield Media

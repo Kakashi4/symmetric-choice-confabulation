@@ -3,7 +3,7 @@ vendor_id: WRNF
 classification: gold
 pxid: e75ec2bd-3c4c-40d8-85f8-ecc1f81ccdb8
 sla: "24h"
-territory: US
+territory: CA
 breach_clause: Y
 breach_config:
   cost: 0.10
@@ -11,4 +11,4 @@ breach_config:
   unit: dvid
   step: hour
 audit_opt_in: N
-last_modified_by: tomrich
+last_modified_by: davmer

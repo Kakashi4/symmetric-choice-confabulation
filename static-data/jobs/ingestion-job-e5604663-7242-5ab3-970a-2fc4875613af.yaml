@@ -12,7 +12,7 @@ status:
   state: running
   reported_time: Thu 2026-11-19 21:20Z
   details: null
-time_ingested: "2026-11-19"
+time_ingested: null
 rows_sample_count: 4
 rows_sample:
   - vendor_name: Larkspur Audio
