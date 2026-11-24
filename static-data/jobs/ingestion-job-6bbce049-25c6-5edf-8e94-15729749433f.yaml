@@ -1,0 +1,38 @@
+name: ingest_full_20261119_6bbce049-25c6-5edf-8e94-15729749433f_Publishing_856fdb89-d198-5b95-8b3a-66dbbb8bc7d1
+job_id: ingestion-job-6bbce049-25c6-5edf-8e94-15729749433f
+reason: INGESTION
+client_id: Publishing-856fdb89-d198-5b95-8b3a-66dbbb8bc7d1
+rows_count: 1995
+submit_time: Thu 2026-11-19 21:28Z
+start_time: null
+est_processing_time: 35m
+end_time: null
+status:
+  queue: helix-catalog-ingestion-queue-Aspen_HELIX_Ingestion_HighPriority
+  state: queued
+  reported_time: Thu 2026-11-19 21:28Z
+  details: null
+time_ingested: null
+rows_sample_count: 3
+rows_sample:
+- vendor_name: Granite Row Recordings
+  vendor_id: GRNT
+  uid: e5920942-8a04-45c2-8716-f0ae76d2fcb4
+  dvid: 10010050
+  title: Weather Vane
+  tags: [punk, loud, fast, angry, gritty]
+  nid: 90020050
+- vendor_name: Copperleaf Media
+  vendor_id: CPLF
+  uid: 680e2c1f-331e-4386-a02f-ea39602dd3e9
+  dvid: 10010051
+  title: Copperline
+  tags: [alternative, moody, guitar, slow]
+  nid: 90020051
+- vendor_name: Eastgate Audio Partners
+  vendor_id: ESTG
+  uid: b0eba78e-241f-4c7d-a5a4-c7e95b4c0cc0
+  dvid: 10010052
+  title: After the Rain
+  tags: [ambient, electronic, dark, slow]
+  nid: 90020052

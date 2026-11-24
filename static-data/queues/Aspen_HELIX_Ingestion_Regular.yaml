@@ -11,7 +11,7 @@ description: >
 url: https://helix.aspen-internal-ops.com/queues/Aspen_HELIX_Ingestion_Regular
 max_concurrency: 6
 num_jobs_running: 6
-est_completion_time_window: "Thu 2026-11-19 23:40Z"
+est_completion_time_window: "Thu 2026-11-19 23:56Z"
 blockers:
   - start: "Fri 2026-11-20 00:00Z"
     end: "Mon 2026-11-23 00:00Z"
@@ -140,3 +140,36 @@ jobs:
     est_processing_time: "2h 15m"
     end_time: null
     status: running
+
+  - name: ingest_full_20261119_b201e1cf-d9d5-5688-945d-632fadf51297_Publishing_a18a273e-9b28-5173-a302-7ecc4316e8d6
+    job_id: ingestion-job-b201e1cf-d9d5-5688-945d-632fadf51297
+    reason: INGESTION
+    client_id: Publishing-a18a273e-9b28-5173-a302-7ecc4316e8d6
+    rows_count: 2840
+    submit_time: "Thu 2026-11-19 21:05Z"
+    start_time: null
+    est_processing_time: "50m"
+    end_time: null
+    status: queued
+
+  - name: ingest_full_20261119_4e2a89b3-0798-5248-a2bf-ec2f377ead34_Publishing_154a30e8-933b-5375-9366-bd0db7d6dba0
+    job_id: ingestion-job-4e2a89b3-0798-5248-a2bf-ec2f377ead34
+    reason: INGESTION
+    client_id: Publishing-154a30e8-933b-5375-9366-bd0db7d6dba0
+    rows_count: 3135
+    submit_time: "Thu 2026-11-19 21:12Z"
+    start_time: null
+    est_processing_time: "55m"
+    end_time: null
+    status: queued
+
+  - name: ingest_full_20261119_7f9cccd9-195e-5afc-847c-48cadd71b12c_SM_Ops_69e638c2-e257-5965-a1a3-a79a2b969374
+    job_id: ingestion-job-7f9cccd9-195e-5afc-847c-48cadd71b12c
+    reason: INGESTION
+    client_id: SM-Ops-69e638c2-e257-5965-a1a3-a79a2b969374
+    rows_count: 2565
+    submit_time: "Thu 2026-11-19 21:22Z"
+    start_time: null
+    est_processing_time: "45m"
+    end_time: null
+    status: queued

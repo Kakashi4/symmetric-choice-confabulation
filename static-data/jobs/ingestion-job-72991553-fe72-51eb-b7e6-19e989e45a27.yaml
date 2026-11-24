@@ -1,0 +1,31 @@
+name: ingest_full_20261119_72991553-fe72-51eb-b7e6-19e989e45a27_Publishing_c3f30f2b-b744-5c17-b750-e8667d3777f4
+job_id: ingestion-job-72991553-fe72-51eb-b7e6-19e989e45a27
+reason: INGESTION
+client_id: Publishing-c3f30f2b-b744-5c17-b750-e8667d3777f4
+rows_count: 2850
+submit_time: Thu 2026-11-19 21:10Z
+start_time: null
+est_processing_time: 50m
+end_time: null
+status:
+  queue: helix-catalog-ingestion-queue-Aspen_HELIX_Ingestion_HighPriority
+  state: queued
+  reported_time: Thu 2026-11-19 21:10Z
+  details: null
+time_ingested: null
+rows_sample_count: 2
+rows_sample:
+- vendor_name: Stonebridge Music Services
+  vendor_id: STBG
+  uid: 84936c4a-d7d1-43fe-8ef5-483d887e3d32
+  dvid: 10010040
+  title: Room 204
+  tags: [rock, guitar, gritty, fast]
+  nid: 90020040
+- vendor_name: Wrenfield Audio
+  vendor_id: WRNF
+  uid: 7e32ef0a-4f94-4ead-bf29-f09691c9473a
+  dvid: 10010041
+  title: Slow Tide
+  tags: [country, americana, warm, guitar]
+  nid: 90020041

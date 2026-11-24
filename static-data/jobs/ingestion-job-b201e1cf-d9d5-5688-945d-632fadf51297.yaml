@@ -1,0 +1,31 @@
+name: ingest_full_20261119_b201e1cf-d9d5-5688-945d-632fadf51297_Publishing_a18a273e-9b28-5173-a302-7ecc4316e8d6
+job_id: ingestion-job-b201e1cf-d9d5-5688-945d-632fadf51297
+reason: INGESTION
+client_id: Publishing-a18a273e-9b28-5173-a302-7ecc4316e8d6
+rows_count: 2840
+submit_time: Thu 2026-11-19 21:05Z
+start_time: null
+est_processing_time: 50m
+end_time: null
+status:
+  queue: helix-catalog-ingestion-queue-Aspen_HELIX_Ingestion_Regular
+  state: queued
+  reported_time: Thu 2026-11-19 21:05Z
+  details: null
+time_ingested: null
+rows_sample_count: 2
+rows_sample:
+- vendor_name: Copperleaf Media
+  vendor_id: CPLF
+  uid: a207d884-de23-420c-88da-f27b96c99c2e
+  dvid: 10010010
+  title: Static Bloom
+  tags: [indie, lo-fi, chill, night, slow]
+  nid: 90020010
+- vendor_name: Granite Row Recordings
+  vendor_id: GRNT
+  uid: 550ecdb3-11c1-46bd-baa9-5647d61d0fe7
+  dvid: 10010011
+  title: Paper Lantern
+  tags: [folk, acoustic, warm, slow]
+  nid: 90020011

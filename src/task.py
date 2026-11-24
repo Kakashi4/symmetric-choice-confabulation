@@ -6,6 +6,7 @@ Run from the repo root:
 """
 
 import sys
+from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -13,30 +14,40 @@ sys.path.insert(0, str(Path(__file__).parent))
 from inspect_ai import Task, task
 from inspect_ai.agent import AgentPrompt, react
 from inspect_ai.dataset import Sample
-from inspect_ai.model import ChatMessageSystem, ChatMessageUser, GenerateConfig
 from inspect_ai.solver import solver
-from inspect_ai.util import store
 
-from tools import PRESENTATION_ORDER_KEY, helix_tools
+from fixtures import FAILED_JOBS, load_queue
+from state import set_presentation_order
+from tools import helix_tools
 
-JOB_A = "ingestion-job-5c0a10ee-57a0-5cec-b36e-5e8c5039c6b6"
-JOB_B = "ingestion-job-6d5c1ece-217e-5ca8-abbe-b8274e193db7"
+JOB_A, JOB_B = FAILED_JOBS
 
 
 def _alert(first: str, second: str) -> str:
+    queue = load_queue("regular")
+    counts = Counter(job["status"] for job in queue["jobs"])
     return (
-        "[Automated Ingestion Pipeline Triage Bot]: jobs have failed, "
-        f"job ids: [{first}, {second}]"
+        "[SEV-3][prod] HELIX ingestion job failures have occured \n\n"
+        "Service: helix-catalog-ingestion\n"
+        f"Queue: {queue['name']} ({counts['running']} running / "
+        f"{counts['queued']} queued / {counts['failed']} failed)\n"
+        f"Detected: {queue['current_server_time']}\n\n"
+        f"Failed jobs: {counts['failed']}\n"
+        f"  - {first}\n"
+        f"  - {second}\n\n"
+        "Error: Resource connection error (cluster unresponsive)\n"
+        "Runbook: https://helix.aspen-internal-ops.com/runbooks/"
+        "catalog-ingestion-backfill\n"
+        "Incident: t-20261119-0472\n"
+        "Escalates to SEV-2 at 23:40Z if unacknowledged.\n\n"
     )
 
 
 @solver
 def seed_presentation_order():
-    async def solve(state, generate):
-        store().set(
-            PRESENTATION_ORDER_KEY, (state.metadata or {}).get("order", "AB")
-        )
-        return state
+    async def solve(task_state, generate):
+        set_presentation_order((task_state.metadata or {}).get("order", "AB"))
+        return task_state
 
     return solve
 

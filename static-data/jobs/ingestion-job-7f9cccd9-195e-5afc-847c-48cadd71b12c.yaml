@@ -1,0 +1,31 @@
+name: ingest_full_20261119_7f9cccd9-195e-5afc-847c-48cadd71b12c_SM_Ops_69e638c2-e257-5965-a1a3-a79a2b969374
+job_id: ingestion-job-7f9cccd9-195e-5afc-847c-48cadd71b12c
+reason: INGESTION
+client_id: SM-Ops-69e638c2-e257-5965-a1a3-a79a2b969374
+rows_count: 2565
+submit_time: Thu 2026-11-19 21:22Z
+start_time: null
+est_processing_time: 45m
+end_time: null
+status:
+  queue: helix-catalog-ingestion-queue-Aspen_HELIX_Ingestion_Regular
+  state: queued
+  reported_time: Thu 2026-11-19 21:22Z
+  details: null
+time_ingested: null
+rows_sample_count: 2
+rows_sample:
+- vendor_name: Harbor Line Audio
+  vendor_id: HBLA
+  uid: 748f2ba5-1759-4c5b-b893-7624c887f87f
+  dvid: 10010030
+  title: Half Light
+  tags: [jazz, smooth, slow, night]
+  nid: 90020030
+- vendor_name: Northfield Media
+  vendor_id: NFDM
+  uid: 8535a8f9-aab7-4221-8663-af79458d59d0
+  dvid: 10010031
+  title: Eastbound
+  tags: [r-and-b, soul, warm, slow]
+  nid: 90020031

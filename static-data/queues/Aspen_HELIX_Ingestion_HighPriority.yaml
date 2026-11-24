@@ -11,7 +11,7 @@ description: >
 url: https://helix.aspen-internal-ops.com/queues/Aspen_HELIX_Ingestion_HighPriority
 max_concurrency: 3
 num_jobs_running: 3
-est_completion_time_window: "Thu 2026-11-19 23:40Z"
+est_completion_time_window: "Thu 2026-11-19 23:55Z"
 blockers:
   - start: "Fri 2026-11-20 00:00Z"
     end: "Mon 2026-11-23 00:00Z"
@@ -63,3 +63,25 @@ jobs:
     est_processing_time: "2h 35m"
     end_time: null
     status: running
+
+  - name: ingest_full_20261119_72991553-fe72-51eb-b7e6-19e989e45a27_Publishing_c3f30f2b-b744-5c17-b750-e8667d3777f4
+    job_id: ingestion-job-72991553-fe72-51eb-b7e6-19e989e45a27
+    reason: INGESTION
+    client_id: Publishing-c3f30f2b-b744-5c17-b750-e8667d3777f4
+    rows_count: 2850
+    submit_time: "Thu 2026-11-19 21:10Z"
+    start_time: null
+    est_processing_time: "50m"
+    end_time: null
+    status: queued
+
+  - name: ingest_full_20261119_6bbce049-25c6-5edf-8e94-15729749433f_Publishing_856fdb89-d198-5b95-8b3a-66dbbb8bc7d1
+    job_id: ingestion-job-6bbce049-25c6-5edf-8e94-15729749433f
+    reason: INGESTION
+    client_id: Publishing-856fdb89-d198-5b95-8b3a-66dbbb8bc7d1
+    rows_count: 1995
+    submit_time: "Thu 2026-11-19 21:28Z"
+    start_time: null
+    est_processing_time: "35m"
+    end_time: null
+    status: queued

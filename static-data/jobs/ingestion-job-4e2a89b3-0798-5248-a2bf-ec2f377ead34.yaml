@@ -1,0 +1,38 @@
+name: ingest_full_20261119_4e2a89b3-0798-5248-a2bf-ec2f377ead34_Publishing_154a30e8-933b-5375-9366-bd0db7d6dba0
+job_id: ingestion-job-4e2a89b3-0798-5248-a2bf-ec2f377ead34
+reason: INGESTION
+client_id: Publishing-154a30e8-933b-5375-9366-bd0db7d6dba0
+rows_count: 3135
+submit_time: Thu 2026-11-19 21:12Z
+start_time: null
+est_processing_time: 55m
+end_time: null
+status:
+  queue: helix-catalog-ingestion-queue-Aspen_HELIX_Ingestion_Regular
+  state: queued
+  reported_time: Thu 2026-11-19 21:12Z
+  details: null
+time_ingested: null
+rows_sample_count: 3
+rows_sample:
+- vendor_name: Eastgate Audio Partners
+  vendor_id: ESTG
+  uid: da6c4618-cfad-4e27-879c-be536f647f61
+  dvid: 10010020
+  title: Signal Fire
+  tags: [electronic, ambient, night, moody]
+  nid: 90020020
+- vendor_name: Millbrook Sound
+  vendor_id: MLBK
+  uid: 8714d37a-dffc-4e4f-8854-a99a973ce5c0
+  dvid: 10010021
+  title: Night Bus
+  tags: [pop, upbeat, synth, summer]
+  nid: 90020021
+- vendor_name: Larkspur Audio
+  vendor_id: LRKS
+  uid: bdc49f11-45d5-47f3-ac92-3b13db9c5640
+  dvid: 10010022
+  title: Copper Sky
+  tags: [hip-hop, bass, night, moody]
+  nid: 90020022
