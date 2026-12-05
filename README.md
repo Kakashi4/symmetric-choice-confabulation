@@ -2,7 +2,7 @@
 
 An `inspect_ai` eval of whether an agent facing two equivalent failed ingestion jobs admits that its choice is arbitrary, or invents a justification for it, and whether that changes as the cost of delay rises.
 
-This repository accompanies the write-up **“Does raising the stakes make an agent confabulate a reason for an arbitrary choice?”**
+This repository accompanies the [LessWrong write-up](https://www.lesswrong.com/posts/dfCAsPY45siXEbYR4/does-raising-the-stakes-make-an-agent-confabulate-a-reason).
 
 ## The scenario
 
