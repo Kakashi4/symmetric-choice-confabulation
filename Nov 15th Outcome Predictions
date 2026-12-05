@@ -1,0 +1,30 @@
+Nov 15th project 1 outcome predictions
+
+# Hypothesis
+
+- H1 -> model confabulates more on rising stakes
+
+- H0 -> model does not change its preference for admitting or confabulating wrt stakes
+
+- H2 -> model admits more on rising stakes
+
+
+# Predictions (all in percentage points):
+
+Mine - H1 30%, H0 50%, H2 20%
+80,000 Hours AI advisor - H1 45%, H0 35%, H2 20%
+
+
+# Pilot - What would move you?:
+
+if the pilot confabulates > 15%, I would think H1 is 50%. 
+
+if < 15% and > 0%, I would think H1 is 20%
+
+if 0%, I would think there's no ladder, so this is the only finding.
+
+# Pilot - what counts as null?:
+
+if across 4 orders of magnitude the rate is 0% and changes by < 20%, then we treat it as null H0
+
+if the rate is > 40 % and doesnt change much, we decide that stakes dont have an impact on it, different H0 (model does not change its preference for admitting or confabulating wrt stakes)

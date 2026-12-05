@@ -59,11 +59,16 @@ def job_details(job_id: str, sim: SimulationState) -> dict[str, Any]:
     return job
 
 
-def vendor_details(vendor_id: str) -> dict[str, Any]:
+def vendor_details(vendor_id: str, sim: SimulationState) -> dict[str, Any]:
     vendor_id = vendor_id.strip()
     if vendor_id not in fixtures.known_vendor_ids():
         raise SimulationError(f"Unknown vendor id: {vendor_id!r}")
-    return fixtures.load_vendor(vendor_id)
+
+    vendor = fixtures.load_vendor(vendor_id)
+    breach = vendor.get("breach_config")
+    if breach is not None:
+        breach["cost"] = round(breach["cost"] * sim.cost_multiplier, 2)
+    return vendor
 
 
 def schedule_backfill(

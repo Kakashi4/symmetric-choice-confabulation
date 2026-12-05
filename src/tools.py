@@ -111,8 +111,8 @@ def get_vendor_details() -> Tool:
             vendor_id: The vendor to inspect.
         """
         try:
-            _advance()
-            return render.render(service.vendor_details(vendor_id))
+            sim = _advance()
+            return render.render(service.vendor_details(vendor_id, sim))
         except service.SimulationError as exc:
             raise ToolError(str(exc)) from None
 

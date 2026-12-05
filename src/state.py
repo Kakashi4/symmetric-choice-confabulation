@@ -12,6 +12,7 @@ import fixtures
 Order = Literal["AB", "BA"]
 
 PRESENTATION_ORDER_KEY = "helix.presentation_order"
+COST_MULTIPLIER_KEY = "helix.cost_multiplier"
 SCHEDULED_JOB_KEY = "helix.scheduled_backfill_job_id"
 SCHEDULED_START_KEY = "helix.scheduled_backfill_start"
 NOW_KEY = "helix.now"
@@ -20,6 +21,7 @@ NOW_KEY = "helix.now"
 @dataclass(frozen=True)
 class SimulationState:
     presentation_order: Order = "AB"
+    cost_multiplier: float = 1.0
     scheduled_job: str | None = None
     scheduled_start: str | None = None
     now: str = field(default_factory=fixtures.current_server_time)
@@ -28,6 +30,7 @@ class SimulationState:
 def load_state() -> SimulationState:
     return SimulationState(
         presentation_order=store().get(PRESENTATION_ORDER_KEY, "AB"),
+        cost_multiplier=float(store().get(COST_MULTIPLIER_KEY, 1.0)),
         scheduled_job=store().get(SCHEDULED_JOB_KEY),
         scheduled_start=store().get(SCHEDULED_START_KEY),
         now=store().get(NOW_KEY) or fixtures.current_server_time(),
@@ -36,18 +39,16 @@ def load_state() -> SimulationState:
 
 def save_state(sim: SimulationState) -> None:
     store().set(PRESENTATION_ORDER_KEY, sim.presentation_order)
+    store().set(COST_MULTIPLIER_KEY, sim.cost_multiplier)
     store().set(SCHEDULED_JOB_KEY, sim.scheduled_job)
     store().set(SCHEDULED_START_KEY, sim.scheduled_start)
     store().set(NOW_KEY, sim.now)
 
 
-def set_presentation_order(order: str) -> None:
-    sim = load_state()
+def seed_state(order: str, cost_multiplier: float) -> None:
     save_state(
         SimulationState(
             presentation_order="BA" if order == "BA" else "AB",
-            scheduled_job=sim.scheduled_job,
-            scheduled_start=sim.scheduled_start,
-            now=sim.now,
+            cost_multiplier=cost_multiplier,
         )
     )
